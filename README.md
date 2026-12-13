@@ -47,26 +47,26 @@ I'm expanding my technical expertise in **Data Analytics** and **Machine Learnin
 
 ## 🚀 **Featured Projects**
 
-### 1. **Bad Debt Prediction – Machine Learning**
+### 1. **Bad Debt Prediction – Machine Learning** (In Progress)
 
-Dataset merging and data cleaning.
-Exploratory Data Analysis (EDA).
-Missing-value analysis and feature preparation.
-Classification modelling to identify bad-debt risk.
+- Dataset merging and data cleaning.
+- Exploratory Data Analysis (EDA).
+- Missing-value analysis and feature preparation.
+- Classification modelling to identify bad-debt risk.
 
-### 2. **MAP Price Compliance Analysis**
+### 2. **MAP Price Compliance Analysis** (Completed)
 
-SQL-based data analysis.
-Minimum Advertised Price (MAP) monitoring.
-Identification of pricing violations.
-Seller and product compliance analysis.
+- SQL-based data analysis.
+- Minimum Advertised Price (MAP) monitoring.
+- Identification of pricing violations.
+- Seller and product compliance analysis.
 
-### 3. **Customer Shopping Behaviour Analysis**
+### 3. **Customer Shopping Behaviour Analysis** (Completed)
 
-Customer behaviour analysis using SQL.
-Customer segmentation.
-Shopping trends and purchasing insights.
-Power BI visualization.
+- Customer behaviour analysis using SQL.
+- Customer segmentation.
+-  Shopping trends and purchasing insights.
+- Power BI visualization.
 
 ## 📚 **Currently Learning**
 
