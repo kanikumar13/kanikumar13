@@ -2,7 +2,7 @@
 
 IT Service Management | Data Analytics | Machine Learning
 
-I'm a technology professional with **13+ years of experience** in IT Service Management, Major Incident Management and Problem Management.
+I'm a technology professional with **13+ years of experience** in IT Service Management.
 
 I'm expanding my technical expertise in **Data Analytics** and **Machine Learning**, focusing on transforming raw data into meaningful business insights.
 
