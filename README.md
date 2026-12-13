@@ -43,6 +43,7 @@ I'm expanding my technical expertise in **Data Analytics** and **Machine Learnin
 - Jupyter Notebook
 - Git & GitHub
 - MySQL Workbench
+- Power BI
 
 ## 🚀 **Featured Projects**
 
